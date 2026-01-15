@@ -1,0 +1,7 @@
+node_modules/
+dist/
+build/
+out/
+.env
+src/lib/db/meta/*
+src/lib/db/*.sql
